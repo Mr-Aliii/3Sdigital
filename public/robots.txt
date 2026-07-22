@@ -1,0 +1,28 @@
+# 3S Digital - Robots.txt
+# Search engines crawling instructions
+
+# Allow all search engines
+User-agent: *
+Allow: /
+
+# Disallow admin panel
+Disallow: /admin/
+
+# Disallow API endpoints
+Disallow: /api/
+
+# Disallow private routes
+Disallow: /*.json
+Disallow: /*.xml$
+
+# Crawl delay (1 second between requests)
+Crawl-delay: 1
+
+# Request interval (in seconds)
+Request-rate: 1/1s
+
+# Sitemap location
+Sitemap: https://www.3sdigital.com/sitemap.xml
+
+# Production domain normalization
+Disallow: /?*  # Block URLs with query parameters at root
